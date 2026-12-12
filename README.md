@@ -25,7 +25,13 @@ I'm a Brazilian IT professional with a background in **Software Development and 
 - 🎓 **Education:** B.Sc. in Information Systems & Technical High School in Computer Networks;
 - 💬 Ask me about React, Node.js, JavaScript, SQL, and my experience with NOC operations;
 - 🌏 Currently living between **Brazil** and **Thailand**;
-- 📫 How to reach me: [LinkedIn](https://www.linkedin.com/in/larissealves/) · [Email](mailto:alves.larisser@gmail.com) 
+- 📫 How to reach me: [LinkedIn](https://www.linkedin.com/in/larissealves/) · [Email](mailto:alves.larisser@gmail.com)
+
+Want to know more about my background, technical skills, and professional development?
+
+- 👩🏻‍💻 [Self Introduction](./00%20-%20Self%20Introduction.md) — My professional background, experience, and career journey.
+- 🛠️ [Technical Skills & Knowledge Areas](./02.%20Technical%20Skills%20%26%20Knowledge%20Areas.md) — Technologies, tools, and technical concepts I work with and study.
+- 🎓 [Courses & Professional Development](./03.%20Latest%20courses.md) — Courses, certifications, and ongoing learning.
 
 ### Tech Stack & Knowledge
 

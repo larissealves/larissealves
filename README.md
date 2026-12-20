@@ -1,24 +1,20 @@
+<div align="center">
+<pre> 
 ✨
-    ✨                          ✨                                                                                 ✨                           ✨
+    ✨               ✨            ✨                    ✨             ✨
+            ✨                                                                   ✨
+                                  ✨             ✨                                          
+ ✨        ✨            ✨              ✨                        ✨                      ✨
 
-                                                    ✨                                                                          ✨
-                                                                                                                                                                                        ✨
- ✨                   ✨                                                     ✨                              ✨
+✨              ✨                    ✨           ✨                             ✨                      
+<div align="center"> 🌱 Nothing special. 
+    Just studying and training :) </div>
+                 ✨
+ ✨            ✨        ✨                    ✨              ✨              ✨         ✨
 
-                                          ✨                                                                                        
-    
-       ✨                                      🌱 Nothing special. Just studying and training :)  
-       
-                                 ✨                                                                                                         ✨
- ✨                   ✨                                                     ✨                              ✨
-
-                                          ✨
-                                                                                                                                     ✨  
+     ✨                ✨           ✨             ✨
+                                                                  ✨         ✨                ✨      
               ✨
-
-                              ✨                                                                                  ✨                              ✨
-                                                          ✨                        ✨
-                                                                                                                                    ✨
- ✨                   ✨                                                     ✨                              ✨
-
-                                          ✨
+✨                               ✨                  ✨                      ✨             ✨ 
+</pre>
+</div>

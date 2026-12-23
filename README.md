@@ -1,18 +1,20 @@
 <div align="center">
 <pre> 
-✨
-    ✨               ✨            ✨                    ✨             ✨
-            ✨                                                                   ✨
-                                  ✨             ✨                                          
- ✨        ✨            ✨              ✨                        ✨                      ✨
+✨              ✨                 ✨
+      ✨               ✨                  ✨          ✨
+  ✨                                                                    ✨
+                                  ✨             ✨            ✨                            
+✨   ✨            ✨                              
 
-✨              ✨                    ✨           ✨                             ✨                      
-<div align="center"> 🌱 Nothing special. 
-    Just studying and training :) </div>
+✨              ✨            ✨         ✨         ✨          ✨ 
+<div align="center"> 
+   ✨   <h3>🌱 Nothing special 
+only studies and training :)</h3>   ✨ 
+</div>   
                  ✨
- ✨            ✨        ✨                    ✨              ✨              ✨         ✨
+ ✨            ✨        ✨                    ✨            ✨            ✨
 
-     ✨                ✨           ✨             ✨                     ✨
+     ✨                ✨           ✨             ✨                ✨
                                             ✨                ✨      
               ✨
 ✨                               ✨                  ✨               ✨ 
